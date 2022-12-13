@@ -32,9 +32,32 @@ Hier onder een schets hoe ik dat ga doen:
 
 ![image](https://user-images.githubusercontent.com/112856590/199231557-c9502550-1ad2-4caf-aed3-33450f69f696.png)
 
-
-
 ## Bouwen
+
+Feedback wat ik heb ontvangen van Larissa Klaasen ben ik gaan verwerken zoals hier onder te zien is heb ik mijn overzicht niet meer in twee listen maar één list van gemaakt dit zorgt voor minder verwarring voor de screen reader. 
+
+![image](https://user-images.githubusercontent.com/112856590/207293153-28ad57e6-f7c2-4671-9c68-296e78c6cd35.png)
+
+Vervolgens heb ik in me CSS bij de (ul) een display: (flex) toegepast zoals hier onder te zien.
+
+![image](https://user-images.githubusercontent.com/112856590/207294199-81078175-88dd-48c5-b599-d001f4691920.png)
+
+Verder had ik nog feedback wat ik ook heb toegepast 
+* Nooit je site beginnen met "Welkom". 
+
+-- Dit heb ik weg gehaald --
+
+* Kleur van de lettertype is niet zo zichtbaar. 
+
+-- kleur heb ik donkerder gemaakt van het lettertype --
+
+* Bij het uploaden van een foto, moet er wel rekening gehouden worden dat het wel een foto van een plant moet zijn.
+
+-- hier heb ik nog geen oplossing voor --
+
+* Achtergrond van h2 nog een extra background color geven, voor het geval de background-image niet zichtbaar is.
+
+-- Hier heb ik bij elke background image een passende background color gegeven. --
 
 
 
