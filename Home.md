@@ -59,12 +59,19 @@ Verder had ik nog feedback wat ik ook heb toegepast
 
 -- Hier heb ik bij elke background image een passende background color gegeven. --
 
-
-
 ## Integreren 
+
+De website staat op Github en heeft een live url: http://plantswap.jalal.student.fdnd.nl/
 
 ## Testen
 
+Ik ben begonnen met de toegankelijkheid test van een Lighthouse Audit.
 
+**1. Lighthouse Audit**
+
+Lighthouse is een geautomatiseerde test die ik in mijn Chrome browser heb uitgevoerd. In de Devtools heb ik de Lighthouse kunnen gebruiken.
+Dit was een groot succes aangezien ik een score van 100% heb behaald. 
+
+![image](https://user-images.githubusercontent.com/112856590/207297497-e46ae733-b978-4bd3-8e8f-d86e6d7e9ec7.png)
 
 
