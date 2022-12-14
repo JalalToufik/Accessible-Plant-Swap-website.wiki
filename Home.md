@@ -75,3 +75,18 @@ Dit was een groot succes aangezien ik een score van 100% heb behaald.
 ![image](https://user-images.githubusercontent.com/112856590/207297497-e46ae733-b978-4bd3-8e8f-d86e6d7e9ec7.png)
 
 
+**2. Handmatige test**
+
+**Keyboard-navigatie Test**
+
+Ik ben gaan navigeren met de (Tab) knop door de website en dit ging zeer goed.
+
+**Screenreader Test**
+
+Ik maakte gebruik van de VoiceOver optie om zo mijn screenreader te testen. Wat mij opviel is dat de informatiestroom wel logisch was, dat zat wel goed.
+
+**Interactive elements Test**
+
+Interactieve elementen, zoals links en knoppen, moeten te onderscheiden zijn van niet-interactieve elementen. Het is moeilijk voor gebruikers om door een site of app te navigeren als ze niet kunnen zien of een element klikbaar is. Hier heb ik zelf geen rekening mee hoeven houden, aangezien ik geen "niet-interactieve elementen" gebruik in mijn website. 
+
+
